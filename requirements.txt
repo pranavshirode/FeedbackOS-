@@ -1,0 +1,29 @@
+# ═══════════════════════════════════════════════════════
+# FeedbackOS — Python Dependencies
+# ═══════════════════════════════════════════════════════
+
+# --- Core Framework ---
+fastapi==0.115.0
+uvicorn[standard]==0.30.0
+pydantic==2.8.0
+python-dotenv==1.0.1
+python-multipart==0.0.9
+
+# --- AI / LLM (Kimi K2.6 via Moonshot OpenAI-compatible API) ---
+openai==1.40.0
+
+# --- Vector Database (Semantic Search + Duplicate Detection) ---
+chromadb==0.5.0
+
+# --- HTTP Requests (Slack Webhooks) ---
+requests==2.32.0
+
+# --- Async File Serving ---
+aiofiles==24.1.0
+
+# --- Database ---
+# SQLite is built into Python — no extra package needed
+# ChromaDB uses its own internal SQLite for persistence
+
+# --- Utilities ---
+regex==2024.7.24
